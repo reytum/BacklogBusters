@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BacklogBusters/static/css/main.304222f8.css",
+    "main.js": "/BacklogBusters/static/js/main.6ef56c4b.js",
+    "index.html": "/BacklogBusters/index.html",
+    "main.304222f8.css.map": "/BacklogBusters/static/css/main.304222f8.css.map",
+    "main.6ef56c4b.js.map": "/BacklogBusters/static/js/main.6ef56c4b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.304222f8.css",
+    "static/js/main.6ef56c4b.js"
+  ]
+}
